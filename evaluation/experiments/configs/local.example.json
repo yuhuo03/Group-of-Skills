@@ -1,0 +1,25 @@
+{
+  "runtime": {
+    "profile": "gpt54",
+    "model": "gpt-5.4",
+    "expected_model": "gpt-5.4-2026-03-05",
+    "reasoning_effort": "low",
+    "completion_token_field": "max_completion_tokens"
+  },
+  "retrieval_python": "../../../.venv-retrieval/bin/python",
+  "upstream": "../../../data/external/graph-of-skills",
+  "skills_root": "../../../data/external/skills_2000",
+  "workspace": "../../../data/external/workspace",
+  "pool": "../../../data/external/pool.json",
+  "skillsbench": {
+    "tasks_root": "../../../data/external/skillsbench/tasks"
+  },
+  "tb2": {
+    "tasks_root": "../../../data/external/terminal-bench-2"
+  },
+  "alfworld": {
+    "config": "../../../data/external/graph-of-skills/evaluation/alfworld/base_config.yaml",
+    "data_root": "../../../data/external/alfworld",
+    "games_manifest": "alfworld_games.json"
+  }
+}

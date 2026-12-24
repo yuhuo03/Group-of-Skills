@@ -1,0 +1,33 @@
+# Local secrets; only the empty example belongs in git
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Python build/test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+# External inputs and generated output
+data/
+tables/
+artifacts/
+outputs/
+runs/
+logs/
+traces/
+*.tar.gz
+*.tar.xz
+*.zip
+.DS_Store
+
+# Local evaluation configuration and environments
+evaluation/experiments/configs/local.json
+.venv-eval/
+
+.venv-retrieval/
